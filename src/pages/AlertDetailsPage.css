@@ -1,0 +1,76 @@
+.alert-details-page {
+  background: #fff;
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.alert-header {
+  background: #f87171;
+  border-radius: 16px;
+  padding: 18px 24px;
+  color: #fff;
+  margin-bottom: 24px;
+}
+
+.active-alerts {
+  background: #fee2e2;
+  border-radius: 12px;
+  padding: 14px 18px;
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.notification-settings {
+  background: #f3f4f6;
+  border-radius: 12px;
+  padding: 18px 18px;
+  margin-bottom: 18px;
+}
+
+.alert-details-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.critical-badge {
+  background: #dc2626;
+  color: #fff;
+  border-radius: 8px;
+  padding: 4px 12px;
+  font-weight: 600;
+}
+
+.alert-actions {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.alert-actions button {
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 8px;
+  padding: 8px 18px;
+  border: none;
+  cursor: pointer;
+}
+
+.alert-actions .speak {
+  background: #2563eb;
+  color: #fff;
+}
+
+.alert-actions .share {
+  background: #f59e42;
+  color: #fff;
+}
+
+.alert-actions .back {
+  background: #dc2626;
+  color: #fff;
+}

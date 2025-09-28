@@ -1,0 +1,196 @@
+/* Hotspot marker styles */
+.hotspot-marker {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  border: 3px solid #fff;
+  background: #ef4444;
+  opacity: 0.95;
+}
+.hotspot-marker.hotspot-critical {
+  background: #ef4444;
+}
+.hotspot-marker.hotspot-pending {
+  background: #fde68a;
+  color: #b45309;
+}
+.hotspot-marker.hotspot-ai {
+  background: #a78bfa;
+}
+/* MapDashboard.css - Styles for Map Dashboard page */
+.map-dashboard {
+  background: #fafbfc;
+  min-height: 100vh;
+  padding: 32px 40px;
+  font-family: 'Inter', Arial, sans-serif;
+}
+.map-dashboard-header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 16px;
+}
+.map-dashboard-header h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.map-dashboard-sub {
+  color: #666;
+  font-size: 1.1rem;
+}
+.live-updates {
+  color: #22c55e;
+  font-weight: 600;
+  font-size: 1rem;
+  margin-left: auto;
+}
+.map-dashboard-filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+.map-dashboard-filters button {
+  background: #f3f4f6;
+  border: none;
+  padding: 6px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 1rem;
+  color: #222;
+  transition: background 0.2s;
+}
+.map-dashboard-filters button.active {
+  background: #111827;
+  color: #fff;
+}
+.count {
+  background: #e5e7eb;
+  border-radius: 8px;
+  padding: 2px 8px;
+  font-size: 0.95rem;
+  margin-left: 6px;
+}
+.map-dashboard-main {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 32px;
+}
+.map-dashboard-map {
+  background: linear-gradient(120deg, #e0e7ff 0%, #d1fae5 100%);
+  border-radius: 16px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  padding: 24px;
+  margin-bottom: 24px;
+  position: relative;
+}
+.map-dashboard-zoom {
+  position: absolute;
+  bottom: 16px;
+  left: 24px;
+  background: #fff;
+  border-radius: 8px;
+  padding: 4px 12px;
+  font-size: 1rem;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+.map-dashboard-legend {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  padding: 24px;
+  margin-bottom: 24px;
+}
+.legend-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.legend-dot {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+.legend-dot.high-risk { background: #ef4444; }
+.legend-dot.medium-risk { background: #f59e42; }
+.legend-dot.pending { background: #fde68a; }
+.legend-dot.ai { background: #a78bfa; }
+.legend-dot.cluster { background: #f87171; }
+.map-dashboard-hotspots {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  padding: 24px;
+  margin-bottom: 24px;
+}
+.hotspots-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.hotspot-card {
+  background: #f9fafb;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 12px;
+}
+.hotspot-card.critical .critical { color: #ef4444; font-weight: 700; }
+.hotspot-card.high .high { color: #f59e42; font-weight: 700; }
+.hotspot-card.medium .medium { color: #fde68a; font-weight: 700; }
+.hotspot-location { font-weight: 600; }
+.hotspot-type { color: #666; font-size: 0.95rem; }
+.hotspot-reports { color: #666; font-size: 0.95rem; }
+.hotspot-risk { font-size: 0.95rem; }
+.hotspot-time { color: #999; font-size: 0.85rem; }
+.map-dashboard-clusters {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  padding: 24px;
+  margin-bottom: 24px;
+  display: flex;
+  gap: 16px;
+}
+.clusters-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.cluster-card {
+  background: #f9fafb;
+  border-radius: 8px;
+  padding: 12px 16px;
+  flex: 1;
+  text-align: center;
+}
+.cluster-card.high-risk { border-left: 4px solid #ef4444; }
+.cluster-card.medium-risk { border-left: 4px solid #f59e42; }
+.cluster-card.low-risk { border-left: 4px solid #22c55e; }
+.cluster-region { font-weight: 600; }
+.cluster-reports { color: #666; font-size: 0.95rem; }
+.cluster-risk { font-size: 0.95rem; }
+.map-dashboard-ai {
+  background: #f3f4f6;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+.ai-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.ai-count {
+  font-weight: 700;
+  color: #a78bfa;
+}

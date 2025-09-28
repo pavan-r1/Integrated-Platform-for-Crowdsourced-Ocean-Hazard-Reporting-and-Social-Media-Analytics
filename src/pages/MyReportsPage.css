@@ -1,0 +1,94 @@
+.my-reports-page {
+  background: #fff;
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.my-reports-page header {
+  background: #22c55e;
+  border-radius: 16px;
+  padding: 18px 24px;
+  color: #fff;
+  margin-bottom: 24px;
+}
+
+.my-reports-page nav button {
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 8px 18px;
+  border: 1px solid #22c55e;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+.report-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  padding: 20px;
+  margin-bottom: 18px;
+}
+
+.report-card .evidence {
+  font-weight: 600;
+}
+
+.report-card .evidence span {
+  background: #f3f4f6;
+  color: #222;
+  border-radius: 8px;
+  padding: 2px 10px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-left: 8px;
+}
+
+.report-card .verified {
+  background: #d1fae5;
+  color: #059669;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+}
+
+.report-card .pending {
+  background: #fef9c3;
+  color: #b45309;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+}
+
+.report-card .report-id {
+  background: #f3f4f6;
+  color: #222;
+  border-radius: 8px;
+  padding: 2px 10px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-left: 8px;
+}
+
+.report-card .actions button {
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 8px;
+  padding: 8px 18px;
+  border: none;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+.report-card .actions .view {
+  background: #22c55e;
+  color: #fff;
+}
+
+.report-card .actions .share {
+  background: #2563eb;
+  color: #fff;
+}

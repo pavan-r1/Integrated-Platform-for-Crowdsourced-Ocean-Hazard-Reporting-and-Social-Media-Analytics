@@ -1,0 +1,240 @@
+/* SocialMonitoring.css - Styles for Social Media Monitoring page */
+.social-monitoring {
+  background: #fafbfc;
+  min-height: 100vh;
+  padding: 32px 40px;
+  font-family: 'Inter', Arial, sans-serif;
+}
+.social-monitoring-header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 16px;
+}
+.social-monitoring-header h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.social-monitoring-sub {
+  color: #666;
+  font-size: 1.1rem;
+}
+.live-monitoring {
+  color: #22c55e;
+  font-weight: 600;
+  font-size: 1rem;
+  margin-left: auto;
+}
+.refresh-btn {
+  background: #f3f4f6;
+  border: none;
+  padding: 6px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 1rem;
+  color: #222;
+  margin-left: 12px;
+}
+.social-monitoring-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-bottom: 24px;
+}
+.sm-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+.sm-card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.sm-card-value {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.sm-card-desc {
+  color: #666;
+  font-size: 0.95rem;
+}
+.sm-card.high-priority { border-left: 4px solid #ef4444; }
+.sm-card.verified-sources { border-left: 4px solid #22c55e; }
+.sm-card.ai-accuracy { border-left: 4px solid #a78bfa; }
+.social-monitoring-search {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.social-monitoring-search input {
+  flex: 1;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  font-size: 1rem;
+}
+.sm-search-filters button {
+  background: #f3f4f6;
+  border: none;
+  padding: 6px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 1rem;
+  color: #222;
+  margin-left: 8px;
+}
+.sm-search-filters button.active {
+  background: #111827;
+  color: #fff;
+}
+.social-monitoring-main {
+  display: flex;
+  gap: 32px;
+}
+.social-monitoring-posts {
+  flex: 2;
+}
+.sm-post {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  padding: 24px;
+  margin-bottom: 24px;
+  position: relative;
+}
+.sm-post-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.sm-user { color: #ef4444; }
+.sm-verified { color: #22c55e; font-size: 0.95rem; }
+.sm-time, .sm-platform { color: #666; font-size: 0.95rem; }
+.sm-post-content {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+.sm-post-meta {
+  color: #666;
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+}
+.sm-keywords span {
+  background: #e0f2fe;
+  color: #0369a1;
+  font-size: 0.9rem;
+  border-radius: 4px;
+  padding: 2px 8px;
+  margin-right: 4px;
+}
+.sm-linked-report {
+  color: #666;
+  font-size: 0.95rem;
+  margin-bottom: 4px;
+}
+.sm-report-id {
+  background: #e0f2fe;
+  color: #0369a1;
+  font-size: 0.9rem;
+  border-radius: 4px;
+  padding: 2px 8px;
+}
+.sm-location {
+  color: #999;
+  font-size: 0.95rem;
+  margin-bottom: 4px;
+}
+.sm-priority-label {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  background: #ef4444;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 6px;
+  padding: 4px 12px;
+}
+.sm-ai-score {
+  position: absolute;
+  top: 24px;
+  right: 120px;
+  background: #a78bfa;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 6px;
+  padding: 4px 12px;
+}
+.sm-sentiment {
+  color: #ef4444;
+  font-size: 0.95rem;
+  margin-bottom: 4px;
+}
+.sm-view-original {
+  background: #f3f4f6;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  margin-top: 8px;
+}
+.social-monitoring-side {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.sm-trending {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  padding: 24px;
+}
+.sm-trending-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.sm-platform-status {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  padding: 24px;
+}
+.sm-platform-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.sm-status-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 4px;
+}
+.sm-status-dot.online { background: #22c55e; }
+.sm-status-dot.offline { background: #ef4444; }
+.sm-ai-processing {
+  background: #f3f4f6;
+  border-radius: 12px;
+  padding: 24px;
+}
+.sm-ai-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
